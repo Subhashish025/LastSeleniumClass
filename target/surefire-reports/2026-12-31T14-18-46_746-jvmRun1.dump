@@ -1,4 +1,4 @@
-# Created at 2026-12-31T13:12:11.332
+# Created at 2026-12-31T14:18:47.431
 org.apache.maven.surefire.api.testset.TestSetFailedException: Suite file D:\SELENIUM_1\LifeShield\testng.xml is not a valid file
 	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.locateTestSets(TestNGXmlTestSuite.java:89)
 	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:112)

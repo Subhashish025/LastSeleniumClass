@@ -1,4 +1,4 @@
-# Created at 2026-12-31T13:07:40.418
+# Created at 2026-12-31T14:19:00.352
 Boot Manifest-JAR contains absolute paths in classpath 'D:\SELENIUM_1\LifeShield\target\test-classes'
 Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
 'other' has different root
