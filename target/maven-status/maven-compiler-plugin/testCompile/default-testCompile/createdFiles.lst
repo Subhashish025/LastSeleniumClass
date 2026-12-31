@@ -1,0 +1,9 @@
+com\lifeshield\testcases\TC_001_addCustomer.class
+com\lifeshield\base\BaseTest.class
+com\lifeshield\testcases\TC_005_BlockduplicatemobilePan.class
+com\lifeshield\testcases\TC_007_Delete.class
+com\lifeshield\testcases\TC_020_verifycostumer.class
+com\lifeshield\testcases\TC_002_editCustomer.class
+com\lifeshield\testcases\TC_005_Validateage.class
+com\lifeshield\testcases\TC_003_RejectCustomer.class
+com\lifeshield\testcases\TC_004_RejectmobilePan.class

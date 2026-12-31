@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.lifeshield.testcases.TC_001_addCustomer">
+        <methods>
+          <include name="setup"/>
+          <include name="adcustomer"/>
+          <include name="teardown"/>
+        </methods>
+      </class> <!-- com.lifeshield.testcases.TC_001_addCustomer -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://testng.org/testng-1.1.xsd" name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <!--<class name="com.lifeshield.testcases.TC_005_BlockduplicatemobilePan"/>-->
+      <class name="com.lifeshield.testcases.TC_001_addCustomer"/>
+      <!--<class name="com.lifeshield.testcases.TC_002_editCustomer"/>
+      <class name="com.lifeshield.testcases.TC_003_RejectCustomer"/>
+      <class name="com.lifeshield.testcases.TC_007_Delete"/>
+      <class name="com.lifeshield.testcases.TC_004_RejectmobilePan"/>
+      <class name="com.lifeshield.testcases.TC_005_Validateage"/>
+      <class name="com.lifeshield.testcases.TC_020_verifycostumer"/>-->
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

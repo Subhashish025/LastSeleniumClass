@@ -1,0 +1,8 @@
+com\lifeshield\pages\CustomerKYCPage.class
+com\lifeshield\pages\LoginPage.class
+com\lifeshield\utilities\RetryAnalyzer.class
+com\lifeshield\utilities\MyListeners.class
+com\lifeshield\base\BasePage.class
+com\lifeshield\utilities\ExcellLibrary.class
+com\lifeshield\pages\CustomerPage.class
+com\lifeshield\pages\CustomerPage_Edit.class
